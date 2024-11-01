@@ -1,42 +1,41 @@
-TBD: Fill in all sections below, Writing "N/A" if a section does not apply to your project.
-
 # Overview
-TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+This project implements a QEMU-based PCIe AI Accelerator Device Driver and userspace framework. The system simulates a hardware AI Accelerator with DMA and IRQ capabilities, allowing efficient data transfer between host memory and the virtual device. The primary goal is to create a driver infrastructure for educational purposes that could be used with real AI acceleration hardware in the future.
 
 # Target Build System
-TBD: Mention whether you plan to use Buildroot or Yocto.
+Not applicable, but:
+* Primary: Yocto
 
 # Hardware Platform
-TBD: Mention the hardware platform you plan to use. Include additional details about how you plan to support your build platform, including links to the relevant documentation, if not in the list of currently supported hardware.
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+* Development Board: NVIDIA Jetson Orin Nano Dev Kit
+* All the specifications related to the development board can be found here: https://developer.nvidia.com/embedded/learn/jetson-orin-nano-devkit-user-guide/hardware_spec.html
 
 # Open Source Projects Used
-TBD: Mention any open-source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+* QEMU (for PCI device emulation): https://www.qemu.org/
+* Linux Kernel (for driver development): https://developer.nvidia.com/embedded/jetson-linux
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.
+From ECEA lectures and assignments:
+* Linux Kernel module development
+* Character driver development concepts from aesdchar
+* IOCTL Interface design
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* DMA buffer management
+* Interrupt handling
+* PCIe device driver development
+* Device Emulation in QEMU
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in a repository at [TBD]
-
-We request X additional repositories for applications Y and Z.
+* Buildroot or Yocto Repository will be hosted at [TBD]
+* ApplicationX code will be hosted in a repository at [TBD]
 
 # Group Overview
-TBD: Fill in this section for group projects, and delete it for individual projects
 
 ## Team project members:
-TBD: list members. List high-level role in the project for each member
+* flemingpatel
 
 # Schedule Page
 TBD: Include a link to the shared schedule wiki page below.
