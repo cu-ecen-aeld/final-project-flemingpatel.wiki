@@ -1,0 +1,42 @@
+TBD: Fill in all sections below, Writing "N/A" if a section does not apply to your project.
+
+# Overview
+TBD: Add your project overview, including goals and motivation. Include at least one block diagram showing all hardware components and interactions.
+
+# Target Build System
+TBD: Mention whether you plan to use Buildroot or Yocto.
+
+# Hardware Platform
+TBD: Mention the hardware platform you plan to use. Include additional details about how you plan to support your build platform, including links to the relevant documentation, if not in the list of currently supported hardware.
+
+TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+
+# Open Source Projects Used
+TBD: Mention any open-source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
+# Previously Discussed Content
+TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.
+
+# New Content
+TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+
+# Shared Material
+TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+
+# Source Code Organization
+TBD: Modify the content below:
+
+Buildroot or Yocto Repository will be hosted at [TBD]
+
+ApplicationX code will be hosted in a repository at [TBD]
+
+We request X additional repositories for applications Y and Z.
+
+# Group Overview
+TBD: Fill in this section for group projects, and delete it for individual projects
+
+## Team project members:
+TBD: list members. List high-level role in the project for each member
+
+# Schedule Page
+TBD: Include a link to the shared schedule wiki page below.
