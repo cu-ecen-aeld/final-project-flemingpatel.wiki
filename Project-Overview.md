@@ -1,5 +1,5 @@
 # Overview
-This project implements a QEMU-based PCIe AI Accelerator Device Driver and userspace framework. The system simulates a hardware AI Accelerator with DMA and IRQ capabilities, allowing efficient data transfer between host memory and the virtual device. The primary goal is to create a driver infrastructure for educational purposes that could be used with real AI acceleration hardware in the future.
+This project implements a simple QEMU-based PCIe device driver and a userspace framework with AI accelerator functions. The system simulates custom AI accelerator hardware functions with DMA and IRQ capabilities, enabling efficient data transfer between host memory and the virtual device. The primary goal is to create a driver infrastructure for educational purposes, with the potential for future use with real AI acceleration hardware.
 
 # Target Build System
 Not applicable, but:
@@ -11,7 +11,7 @@ Not applicable, but:
 
 # Open Source Projects Used
 * QEMU (for PCI device emulation): https://www.qemu.org/
-* Linux Kernel (for driver development): https://developer.nvidia.com/embedded/jetson-linux
+* Linux Kernel (for driver development): https://github.com/torvalds/linux / https://developer.nvidia.com/embedded/jetson-linux
 
 # Previously Discussed Content
 From ECEA lectures and assignments:
@@ -29,8 +29,8 @@ From ECEA lectures and assignments:
 N/A
 
 # Source Code Organization
-* Buildroot or Yocto Repository will be hosted at [TBD]
-* ApplicationX code will be hosted in a repository at [TBD]
+* Buildroot or Yocto Repository will be hosted at: N/A for now
+* Application code will be hosted in a repository at: https://github.com/flemingpatel/pcie_accel_emu
 
 # Group Overview
 
@@ -38,4 +38,5 @@ N/A
 * flemingpatel
 
 # Schedule Page
-TBD: Include a link to the shared schedule wiki page below.
+* Schedule wiki page:
+* Project schedule page:
