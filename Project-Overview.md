@@ -32,7 +32,7 @@ From ECEA lectures and assignments:
 N/A
 
 # Source Code Organization
-* Buildroot or Yocto Repository will be hosted at: N/A for now
+* Yocto Repository will be hosted at: https://github.com/cu-ecen-aeld/final-project-flemingpatel
 * Application code will be hosted in a repository at: https://github.com/flemingpatel/pcie_accel_emu
 
 # Group Overview
