@@ -38,5 +38,5 @@ N/A
 * flemingpatel
 
 # Schedule Page
-* Schedule wiki page:
-* Project schedule page:
+* Schedule wiki page: https://github.com/cu-ecen-aeld/final-project-flemingpatel/wiki/Final-Project-Assignment-Schedule-Page
+* Project schedule page: https://github.com/users/flemingpatel/projects/3
