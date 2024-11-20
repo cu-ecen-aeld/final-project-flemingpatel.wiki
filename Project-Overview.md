@@ -7,7 +7,7 @@ The project is ambitious and non-trivial, with many unknowns. However, I will su
 
 # Target Build System
 Not applicable, but:
-* Primary: Yocto
+* Primary: Buildroot
 
 # Hardware Platform
 * Development Board: NVIDIA Jetson Orin Nano Dev Kit
@@ -33,7 +33,7 @@ From ECEA lectures and assignments:
 N/A
 
 # Source Code Organization
-* Yocto Repository will be hosted at: https://github.com/cu-ecen-aeld/final-project-flemingpatel
+* Buildroot Repository will be hosted at: https://github.com/flemingpatel/pcie_accel_emu (subject to change)
 * Application code will be hosted in a repository at: https://github.com/flemingpatel/pcie_accel_emu
 
 # Group Overview
