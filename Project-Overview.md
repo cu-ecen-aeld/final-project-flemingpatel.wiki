@@ -1,9 +1,9 @@
 # Overview
-This project implements a simple QEMU-based PCIe device driver and a userspace framework with AI accelerator functions. The system simulates custom AI accelerator hardware functions with DMA and IRQ capabilities, enabling efficient data transfer between host memory and the virtual device. The primary goal is to create a driver infrastructure for educational purposes, with the potential for future use with real AI acceleration hardware.
+This project implements a simple QEMU-based PCIe device driver and a userspace framework with AI accelerator functions. The system simulates custom AI accelerator hardware functions with DMA and IRQ capabilities, enabling efficient data transfer between host memory and the virtual device. The primary goal is to create a driver infrastructure for educational purposes.
 
 The project is ambitious and non-trivial, with many unknowns. However, I will submit a simple, working driver and userspace component of the framework.
 
-<img width="862" alt="d1" src="https://github.com/user-attachments/assets/2f2ea38b-9505-4d89-977d-539b3f44b5fc">
+<img width="941" alt="hd1" src="https://github.com/user-attachments/assets/0be5e5f4-7051-44be-9c90-de0b23582b58">
 
 # Target Build System
 Not applicable, but:
@@ -33,7 +33,7 @@ From ECEA lectures and assignments:
 N/A
 
 # Source Code Organization
-* Buildroot Repository will be hosted at: https://github.com/flemingpatel/pcie_accel_emu (subject to change)
+* Buildroot Repository will be hosted at: https://github.com/flemingpatel/pcie_accel_emu
 * Application code will be hosted in a repository at: https://github.com/flemingpatel/pcie_accel_emu
 
 # Group Overview
